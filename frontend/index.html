@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contacts Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Contacts Manager</h2>
+
+<form id="contactForm">
+  <input type="text" id="name" placeholder="Name" required>
+  <input type="email" id="email" placeholder="Email" required>
+  <input type="text" id="phone" placeholder="Phone" required>
+  <button type="submit">Add Contact</button>
+</form>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th><th>Email</th><th>Phone</th><th>Action</th>
+    </tr>
+  </thead>
+  <tbody id="contactList"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
